@@ -1,0 +1,29 @@
+# Xilinx Vivado generated files — regenerable, machine-specific, do not commit
+*.jou
+*.log
+*.str
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.srcs/
+.Xil/
+vivado*.backup.*
+*.bit
+*.ltx
+*.dcp
+
+# Simulation output
+*.wdb
+*.vcd
+xsim.dir/
+webtalk*.jou
+webtalk*.log
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
